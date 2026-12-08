@@ -75,6 +75,7 @@ Chrome extensions simplify the development process by providing powerful tools r
 - **[WhatFont](https://www.whatfont.com/)**: Identify fonts used on a webpage.  
 - **[ColorZilla](https://www.colorzilla.com/chrome/)**: Eyedropper and gradient inspector for webpages.  
 - **[Font Finder](https://chrome.google.com/webstore/detail/font-finder/)**: Inspect and analyze fonts in detail.  
+- **[Save to Refto](https://refto.one/app/extension)**: Clip web images, UI regions, and full-page screenshots with source links into a local-first Mac design library.  
 
 ---
 
