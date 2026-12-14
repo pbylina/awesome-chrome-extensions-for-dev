@@ -30,7 +30,8 @@ Chrome extensions simplify the development process by providing powerful tools r
 - **[Visual Studio Code for Web](https://vscode.dev/)**: Access VS Code directly in your browser.  
 - **[Tab Wrangler](https://tabwrangler.com)**: Automatically close inactive tabs to manage memory usage.  
 - **[JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/)**: Beautify JSON responses for easy reading.  
-- **[Clipboard History Pro](https://clipboardhistory.pro/)**: Save and manage clipboard history for better productivity.  
+- **[Clipboard History Pro](https://clipboardhistory.pro/)**: Save and manage clipboard history for better productivity.
+- **[ClipIQ](https://clipiq.connectez.xyz/)**: Privacy-first local clipboard history as typed cards, with Ctrl+Shift+V fuzzy search, ;snippets and burn-after-pasting clips; free, no account. [Install](https://clipiq-go.mukulgupta0014.workers.dev/directory).  
 - **[Session Buddy](https://sessionbuddy.com/)**: Manage and restore Chrome sessions effortlessly.
 
 ---
