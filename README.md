@@ -23,6 +23,7 @@ Chrome extensions simplify the development process by providing powerful tools r
 - **[Web Developer](https://chrispederick.com/work/web-developer/)**: Suite of tools for inspecting and debugging web pages.  
 - **[Redux DevTools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd)**: Debug Redux applications with ease.  
 - **[Puppeteer Recorder](https://chrome.google.com/webstore/detail/puppeteer-recorder/djeegiggegleadkkbgopoonhjimgehda)**: Record and generate Puppeteer scripts directly in Chrome.
+-  **[Agent Inspecto](https://github.com/dankezo/agent-inspecto)**: Let your AI agent control an armed browser tab through 11 fixed actions, local only.
 
 ---
 
