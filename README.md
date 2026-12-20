@@ -32,6 +32,7 @@ Chrome extensions simplify the development process by providing powerful tools r
 - **[JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/)**: Beautify JSON responses for easy reading.  
 - **[Clipboard History Pro](https://clipboardhistory.pro/)**: Save and manage clipboard history for better productivity.  
 - **[Session Buddy](https://sessionbuddy.com/)**: Manage and restore Chrome sessions effortlessly.
+- **[Visual Timer for Google Slides](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc)**: Add live countdown timers, stopwatches, and auto-advance inside Google Slides presentations.
 
 ---
 
